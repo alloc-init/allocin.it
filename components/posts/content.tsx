@@ -96,7 +96,7 @@ export const Content = ({ data }: { data: MediaCard[] }) => {
   return (
     <div id="content-heading" className={styles.archive}>
       <header className={styles.header}>
-        <h1>Media</h1>
+        <h1>Content</h1>
         <p>Talks, interviews and coverage of our work.</p>
       </header>
 
