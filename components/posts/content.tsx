@@ -6,7 +6,7 @@ export type MediaCard =
   MediaCardsQueryQuery["mediaCardConnection"]["edges"][number]["node"];
 
 const categories = [
-  { id: "media", label: "Interviews & talks" },
+  { id: "media", label: "Interviews & Talks" },
   { id: "podcast", label: "Podcasts" },
   { id: "news", label: "Coverage" },
 ] as const;

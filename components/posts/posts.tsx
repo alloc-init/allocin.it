@@ -10,7 +10,7 @@ import styles from "./posts.module.css";
 
 const categories = [
   { id: "research", label: "Research papers" },
-  { id: "articles", label: "Articles" },
+  { id: "articles", label: "Blogs" },
 ] as const;
 type Category = "all" | (typeof categories)[number]["id"];
 
@@ -120,7 +120,7 @@ export const Posts = ({ data, research }: { data: PostListItem[]; research: Pape
   return (
     <div id="posts-heading" className={archive.archive}>
       <header className={archive.header}>
-        <h1>Posts</h1>
+        <h1>Research</h1>
         <p>Research papers, ideas and updates from our team.</p>
       </header>
       <div className={archive.toolbar}>
