@@ -1,9 +1,9 @@
 {
   "title": "Bitcoin PIPES v2 | Misha Komarov SLP776",
-  "date": "2026-09-24",
-  "category": "media",
+  "category": "podcast",
   "image": "/uploads/stephan-livera-pipes-v2.jpg",
   "publisher": "Stephan Livera",
+  "date": "2026-09-24T00:00:00.000Z",
   "description": "Misha Komarov discusses witness encryption, Bitcoin covenants, and programmable vaults with Stephan Livera.",
   "url": "https://www.youtube.com/watch?v=WxAbi1NVhr4",
   "order": -2
