@@ -77,7 +77,7 @@ const MediaCard: Collection = {
       type: "number",
       name: "order",
       label: "Display Order",
-      description: "Lower numbers appear first within the selected category.",
+      description: "Used only when publication dates match or are missing. Lower numbers appear first.",
       required: true,
     },
   ],
