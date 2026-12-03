@@ -7,7 +7,6 @@ const MediaCard: Collection = {
   format: "json",
   defaultItem: {
     category: "media",
-    order: 100,
   },
   fields: [
     {
@@ -72,13 +71,6 @@ const MediaCard: Collection = {
           return "Enter a complete https:// or http:// link.";
         },
       },
-    },
-    {
-      type: "number",
-      name: "order",
-      label: "Display Order",
-      description: "Used only when publication dates match or are missing. Lower numbers appear first.",
-      required: true,
     },
   ],
 };

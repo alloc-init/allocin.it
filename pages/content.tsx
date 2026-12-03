@@ -40,6 +40,6 @@ async function getMediaCards(): Promise<MediaCard[]> {
 
   return cards.sort((a, b) =>
     publicationTime(b.date) - publicationTime(a.date) ||
-    a.order - b.order || a.id.localeCompare(b.id)
+    a.id.localeCompare(b.id)
   );
 }
