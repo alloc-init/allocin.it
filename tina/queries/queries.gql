@@ -32,7 +32,7 @@ fragment FeaturesBlockParts on PageBlocksFeatures {
 }
 
 query mediaCardsQuery($after: String) {
-    mediaCardConnection(first: 100, after: $after, sort: "order") {
+    mediaCardConnection(first: 100, after: $after) {
         edges {
             node {
                 id
@@ -43,7 +43,6 @@ query mediaCardsQuery($after: String) {
                 description
                 date
                 url
-                order
             }
         }
         pageInfo {

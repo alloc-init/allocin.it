@@ -33,5 +33,13 @@ async function getMediaCards(): Promise<MediaCard[]> {
     after = pageInfo.hasNextPage ? pageInfo.endCursor : undefined;
   } while (after);
 
-  return cards.sort((a, b) => a.order - b.order || a.id.localeCompare(b.id));
+  const publicationTime = (date?: string | null) => {
+    const time = Date.parse(date || "");
+    return Number.isFinite(time) ? time : -Infinity;
+  };
+
+  return cards.sort((a, b) =>
+    publicationTime(b.date) - publicationTime(a.date) ||
+    a.id.localeCompare(b.id)
+  );
 }
